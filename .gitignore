@@ -11,3 +11,14 @@ assets/libs/
 node_modules/
 vendor
 .idea
+
+# LaTeX paper sources - not part of the website
+nwa.tex
+nwapreprint.sty
+fancyhdr.sty
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz

@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Updating my beliefs constantly.
+subtitle: Control for foundation models, across diverse representations.
 
 profile:
   align: right
@@ -26,6 +26,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in the [Computer Science Department](https://www.cs.ucla.edu/) at the **University of California, Los Angeles (UCLA)**, where I am a member of the [StarAI Lab](https://starai.cs.ucla.edu/). I am fortunate to be advised by [Professor Guy Van den Broeck](https://web.cs.ucla.edu/~guyvdb/).
+I am a Ph.D. student in the [Computer Science Department](https://www.cs.ucla.edu/) at the University of California, Los Angeles (UCLA), where I am a member of the [StarAI Lab](https://starai.cs.ucla.edu/). I am fortunate to be advised by [Professor Guy Van den Broeck](https://web.cs.ucla.edu/~guyvdb/).
 
-My research lies at the intersection of **probabilistic machine learning** and **deep generative models**. I focus on the methodology, algorithms, and applications of **tractable probabilistic models**. My goal is to integrate these models with large foundation models (like LLMs) to enable **efficient and exact reasoning**. By improving their inference capabilities, I aim to make these powerful systems more **glass-box**, explainable, and reliable.
+My research lies at the intersection of **probabilistic reasoning** and **foundation models**. I focus on the methodology and algorithms of tractable probabilistic models for controlled generation. Given a partial output, we estimate the probability that its future completion will satisfy a constraint, then guide generation toward valid continuations with **formal guarantees**.
+
+I am interested in building principled control methods that work across diverse representations and modalities. My work spans safety and alignment constraints in language and vision-language models ([TRACE](https://arxiv.org/abs/2504.18535)), nested constraints of arbitrary length for structured output and code, and guaranteed embodied planning for robotics ([Meta-Ctrl](https://arxiv.org/abs/2608.22149)).
+
+**I am looking for a Summer 2027 research internship.** Feel free to reach out at <a href="mailto:gwenweng@ucla.edu">gwenweng@ucla.edu</a>.

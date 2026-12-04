@@ -1,9 +1,11 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"CoRL":
+  url: https://www.corl.org/
+  color: "#8a2b06"
+
+"ICML":
+  url: https://icml.cc/
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"Preprint":
+  url: https://arxiv.org/
+  color: "#6b7280"
