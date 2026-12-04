@@ -1,9 +1,8 @@
 ---
 layout: post
-title: "Amazon Trainium Fellowship"
-date: 2025-10-15 10:00:00
+date: 2026-10-15
 inline: true
 related_posts: false
 ---
 
-Received a one-year **Amazon Trainium Fellowship** for research on tractable probabilistic models for controllable LLM generation, and gave an invited talk on TRACE at **AWS AI Labs**.
+Gave a lightning talk at the **Amazon Science Hub** on **Meta-Ctrl**, about robot plan generation with guaranteed constraint satisfaction.

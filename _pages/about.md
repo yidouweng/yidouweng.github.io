@@ -33,3 +33,10 @@ My research lies at the intersection of **probabilistic reasoning** and **founda
 I am interested in building principled control methods that work across diverse representations and modalities. My work spans safety and alignment constraints in language and vision-language models ([TRACE](https://arxiv.org/abs/2504.18535)), nested constraints of arbitrary length for structured output and code, and guaranteed embodied planning for robotics ([Meta-Ctrl](https://arxiv.org/abs/2608.22149)).
 
 **I am looking for a Summer 2027 research internship.** Feel free to reach out at <a href="mailto:gwenweng@ucla.edu">gwenweng@ucla.edu</a>.
+
+### Honors & Talks
+
+- **Spotlight paper**, Conference on Robot Learning (CoRL), 2026 (top 4.4%), for *Meta-Ctrl*
+- **Lightning talk**, Amazon Science Hub, Oct 2026: *Meta-Ctrl*, robot plan generation with guaranteed constraint satisfaction
+- **Invited talk**, Amazon (Pasadena), Oct 2025: *TRACE*, probabilistic reasoning for controllable LLM generation
+- **Amazon Trainium Fellow**, 2025: one-year fellowship covering research and tuition
