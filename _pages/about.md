@@ -36,7 +36,7 @@ I am interested in building principled control methods that work across diverse 
 
 ### Honors & Talks
 
-- **Spotlight paper**, Conference on Robot Learning (CoRL), 2026 (top 4.4%), for *Meta-Ctrl*
-- **Lightning talk**, Amazon Science Hub, Oct 2026: *Meta-Ctrl*, robot plan generation with guaranteed constraint satisfaction
-- **Invited talk**, Amazon (Pasadena), Oct 2025: *TRACE*, probabilistic reasoning for controllable LLM generation
+- **Spotlight paper**, Conference on Robot Learning (CoRL), 2026 (top 4.4%), for _Meta-Ctrl_
+- **Lightning talk**, Amazon Science Hub, Oct 2026: _Meta-Ctrl_, robot plan generation with guaranteed constraint satisfaction
+- **Invited talk**, Amazon (Pasadena), Oct 2025: _TRACE_, probabilistic reasoning for controllable LLM generation
 - **Amazon Trainium Fellow**, 2025: one-year fellowship covering research and tuition
