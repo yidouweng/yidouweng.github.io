@@ -402,12 +402,27 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-trace-accepted-at-icml-2025",
+            },},{id: "news-honored-to-be-named-an-amazon-trainium-fellow-this-one-year-fellowship-supports-my-research-on-tractable-probabilistic-models-for-controllable-llm-generation",
+          title: 'Honored to be named an Amazon Trainium Fellow! This one-year fellowship supports my...',
+          description: "",
+          section: "News",},{id: "news-trace-accepted-at-icml-2025",
           title: 'TRACE accepted at ICML 2025!',
           description: "Our paper on controllable language generation was accepted to the International Conference on Machine Learning (ICML) 2025.",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
-            },},{id: "projects-project-1",
+            },},{id: "news-gave-an-invited-talk-on-trace-at-amazon-s-pasadena-office-about-probabilistic-reasoning-for-controllable-llm-generation",
+          title: 'Gave an invited talk on TRACE at Amazon’s Pasadena office, about probabilistic reasoning...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-horizonless-lookahead-extends-constrained-decoding-from-regular-to-context-free-rules-so-nested-formats-like-json-and-code-can-be-controlled-llama-3-1-8b-hits-100-format-validity-on-deepjsoneval-above-gemini-2-5-pro-on-content-accuracy",
+          title: 'New preprint — Horizonless Lookahead extends constrained decoding from regular to context-free rules,...',
+          description: "",
+          section: "News",},{id: "news-gave-a-lightning-talk-at-the-amazon-science-hub-on-meta-ctrl-about-robot-plan-generation-with-guaranteed-constraint-satisfaction",
+          title: 'Gave a lightning talk at the Amazon Science Hub on Meta-Ctrl, about robot...',
+          description: "",
+          section: "News",},{id: "news-meta-ctrl-was-accepted-to-corl-2026-as-a-spotlight-top-4-4-it-guarantees-valid-robot-plans-by-decoupling-syntactic-and-semantic-constraints-arxiv",
+          title: 'Meta-Ctrl was accepted to CoRL 2026 as a Spotlight (top 4.4%)! It guarantees...',
+          description: "",
+          section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
